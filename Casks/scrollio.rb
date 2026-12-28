@@ -1,6 +1,6 @@
 cask "scrollio" do
-  version "1.3.1"
-  sha256 "91841b0d00cdeba4e72e39ec1339a71bd6fa4a7078eaa95c28ad36e373a32427"
+  version "1.3.2"
+  sha256 "2437690ca23d6725fba37410ea1dce7e82b03f779817b1bab3f693971e2f9d71"
 
   url "https://github.com/Scorpio3310/scrollio/releases/download/v#{version}/Scrollio-#{version}.dmg"
   name "Scrollio"
